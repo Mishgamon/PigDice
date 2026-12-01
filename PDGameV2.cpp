@@ -22,7 +22,7 @@ m_myTurn.takeTurn();
     m_gameScore+=m_myTurn.getScoreThisTurn();
 }
 
-int PDGameV2::getScore() {
+int PDGameV2::getGameScore() {
     return m_gameScore;
 }
 
