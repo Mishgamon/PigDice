@@ -110,10 +110,10 @@ void Multiplayer::declareWinner(int index, int next) {
 }else declareWinner(next,next+1);
 }
 
-int Multiplayer::displayPoints() {
+void Multiplayer::displayPoints() {
 
-    for (PDGameV2 i:m_players) {
-        std::cout<<i.getPlayerName()<<" (Score: "<<i.getGameScore()<<") | ";
+    for (PDGameV2 h:m_players) {
+        std::cout<<h.getPlayerName()<<" (Score: "<<h.getGameScore()<<") | ";
     }
 }
 

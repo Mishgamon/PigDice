@@ -16,7 +16,7 @@ public:
     ~Multiplayer();
     void startAllGames();
 private:
-    int displayPoints();
+    void displayPoints();
     bool targetScoreCheck(int score);
     void declareWinner(int index,int next);
 
