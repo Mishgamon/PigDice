@@ -53,7 +53,7 @@ void Multiplayer::startAllGames() {
            "Let's Play PIG Dice!\n * See which player will reach 50 points in the fewest turns.\n * Turn ends when you hold or roll a 1.\n * If you roll a 1, you lose all points for the turn.\n * If you hold, you bank all points for the turn to the game score. \n";
     while (!m_allGameOver) {
         for (int i = 0; i < playerz; i++){
-            std::cout<<m_players.at(i).getPlayerName();
+            std::cout<<m_players.at(i).getPlayerName()<<" (Score: "<<m_players.at(i).getGameScore();
             m_players.at(i).playGame();
             std::cout << "\n\n";
             targetScoreCheck(m_players.at(i).getGameScore());
